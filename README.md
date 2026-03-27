@@ -1,4 +1,4 @@
-# dyslexia-friendly-website
+# Aksharly
 A simple and accessible website(project) designed to help children with dyslexia read and navigate content easily. The project focuses on readability, clean layout, and user comfort.
 This project provides a dyslexia-friendly interface by:
 - Using easy-to-read fonts
